@@ -1,0 +1,14 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "version": "v1.0.4",
+    "id": "ai.predictivebuffer",
+    "name": "Predictive Input Buffer",
+    "description": "Trajectory-based 1-2 frame press and wave release input buffer.",
+    "developers": [
+        "lilWC",
+        "n1tr0rmx_"
+    ]
+}
